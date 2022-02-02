@@ -3,9 +3,9 @@
 * [https://exerror.com/remote-support-for-password-authentication-was-removed-on-august-13-2021-please-use-a-personal-access-token-instead/](https://exerror.com/remote-support-for-password-authentication-was-removed-on-august-13-2021-please-use-a-personal-access-token-instead/)
 
 ```
-* git init
-* git add .
-* git commit -m "First commit"
-* git remote set-url origin https://<token>@github.com/<username>/<repo>
-* git push --set-upstream origin master
+git init
+git add .
+git commit -m "First commit"
+git remote set-url origin https://<token>@github.com/<username>/<repo>
+git push --set-upstream origin master
 ````
